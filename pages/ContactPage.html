@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Suryakanta Senapati</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(145deg, #1f1f1f, #3a3a3a);
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      perspective: 1000px;
+    }
+
+    .card {
+      position: relative;
+      background: #2a2a2a;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+      transform: rotateY(15deg) rotateX(10deg);
+      transition: transform 0.5s ease;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: rotateY(0deg) rotateX(0deg);
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #00ffd5;
+      margin-bottom: 20px;
+    }
+
+    .info {
+      font-size: 1.1rem;
+      margin: 10px 0;
+      line-height: 1.6;
+    }
+
+    .info span {
+      color: #00ffae;
+    }
+
+    .thanks {
+      margin-top: 30px;
+      font-size: 1.2rem;
+      font-style: italic;
+      color: #ff9c00;
+      text-align: center;
+      animation: glow 1.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff9c00; }
+      to { text-shadow: 0 0 20px #fff000; }
+    }
+
+    /* MAGIC BACKGROUND EFFECT */
+    .sparkle {
+      position: absolute;
+      width: 15px;
+      height: 15px;
+      background-image: radial-gradient(circle, #ff80ff 0%, transparent 70%);
+      pointer-events: none;
+      border-radius: 50%;
+      animation: sparkleAnim 1s ease-out forwards;
+    }
+
+    @keyframes sparkleAnim {
+      0% {
+        transform: scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: scale(3);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="contactCard">
+    <h1>Contact Me</h1>
+    <div class="info"><strong>Name:</strong> <span>Suryakanta Senapati</span></div>
+    <div class="info"><strong>Contact Number:</strong> <span>7848817688</span></div>
+    <div class="info"><strong>Email ID:</strong> <span>senapatisuryakant4@gmail.com</span></div>
+    <div class="thanks">THANK YOU For visiting my WEB 🔱</div>
+  </div>
+
+  <script>
+    const card = document.getElementById('contactCard');
+
+    card.addEventListener('mousemove', (e) => {
+      const sparkle = document.createElement('div');
+      sparkle.classList.add('sparkle');
+      sparkle.style.left = `${e.offsetX}px`;
+      sparkle.style.top = `${e.offsetY}px`;
+      card.appendChild(sparkle);
+      
+      setTimeout(() => {
+        sparkle.remove();
+      }, 1000);
+    });
+  </script>
+
+</body>
+</html>

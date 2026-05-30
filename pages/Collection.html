@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NLP Collections</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #0a0a0a;
+      color: white;
+    }
+
+    header {
+      background: #111;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      color: #FFD700;
+    }
+
+    .container {
+      padding: 50px;
+    }
+
+    .collection-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background-color: #1a1a1a;
+      border: 1px solid #333;
+      border-radius: 15px;
+      padding: 20px;
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 15px #ffcc00;
+    }
+
+    .card h3 {
+      color: #FFD700;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+
+    .btn {
+      background-color: #FFD700;
+      color: black;
+      border: none;
+      padding: 10px 15px;
+      margin-top: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background-color: #ffdb4d;
+    }
+
+    footer {
+      background-color: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>NLP Collections</h1>
+    <a href="index.html" class="btn">← Back to Home</a>
+  </header>
+<div class="collection-grid">
+
+  <div class="card">
+    <img src="https://thebrainvine.com/wp-content/uploads/2019/11/Google-BERT.jpg" alt="BERT Image" style="width:100%; border-radius: 10px;">
+    <h3>BERT (Bidirectional Encoder Representations)</h3>
+    <p>Google's powerful transformer-based model for language understanding.</p>
+    <button class="btn">View Model</button>
+  </div>
+
+  <div class="card">
+    <img src="https://miro.medium.com/v2/resize:fit:1200/1*p2_qXJHEx74aFnhm7-YA7A.jpeg" alt="GPT-3 Image" style="width:100%; border-radius: 10px;">
+    <h3>GPT-3 by OpenAI</h3>
+    <p>Autoregressive language model with 175B parameters. Used in ChatGPT.</p>
+    <button class="btn">Explore Tool</button>
+  </div>
+
+  <div class="card">
+    <img src="https://miro.medium.com/v2/resize:fit:1358/1*f0_O1DXxA4kVgXwFMB0LsQ.png" alt="Word2Vec Image" style="width:100%; border-radius: 10px;">
+    <h3>Word2Vec</h3>
+    <p>Classic neural embedding model converting words into vectors. Created by Google.</p>
+    <button class="btn">See Details</button>
+  </div>
+
+  <div class="card">
+    <img src="https://365datascience.com/resources/blog/thumb@1024_hsgjdcymxg5-is-hugging-face-open-source.webp" alt="HuggingFace Image" style="width:100%; border-radius: 10px;">
+    <h3>HuggingFace Transformers</h3>
+    <p>Open-source NLP library with thousands of pre-trained models.</p>
+    <button class="btn">Visit Repo</button>
+  </div>
+
+  <div class="card">
+    <img src="https://tensorleap.ai/wp-content/uploads/2023/09/open.png" alt="SQuAD Image" style="width:100%; border-radius: 10px;">
+    <h3>SQuAD Dataset</h3>
+    <p>Stanford Question Answering Dataset used to train QA models.</p>
+    <button class="btn">View Dataset</button>
+  </div>
+
+  <div class="card">
+    <img src="https://statusneo.com/wp-content/uploads/2023/03/ss1.png" alt="NER Image" style="width:100%; border-radius: 10px;">
+    <h3>Named Entity Recognition (NER)</h3>
+    <p>Identify names, locations, dates, and more from raw text using SpaCy or transformers.</p>
+    <button class="btn">Try Demo</button>
+  </div>
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn7Ib17SXL3-V-3Ader5a84HvtxcmUASLw8A&s" alt="XLNet Image" style="width:100%; border-radius: 10px;">
+    <h3>XLNet</h3>
+    <p>A transformer model that outperforms BERT by learning better context using permutation.</p>
+    <button class="btn">View Architecture</button>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn.educba.com/academy/wp-content/uploads/2020/07/CSS-Text-Transform.jpg" alt="T5 Image" style="width:100%; border-radius: 10px;">
+    <h3>T5 (Text-To-Text Transfer Transformer)</h3>
+    <p>Google’s model that turns all NLP tasks into a text-to-text format. Very flexible.</p>
+    <button class="btn">Explore T5</button>
+  </div>
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5O0WHZ-tu3_-zGnNARjFVqvCJHB9RwDtiyA&s" alt="spaCy Image" style="width:100%; border-radius: 10px;">
+    <h3>spaCy</h3>
+    <p>Industrial-strength NLP toolkit for fast NER, POS tagging, and more.</p>
+    <button class="btn">Start with spaCy</button>
+  </div>
+
+  <div class="card">
+    <img src="https://engineering.fb.com/wp-content/uploads/2017/05/gnxafgefkg714debaaaaaadkcmzgbj0jaaab.jpg" alt="FastText Image" style="width:100%; border-radius: 10px;">
+    <h3>FastText</h3>
+    <p>Facebook's library for efficient word representations and text classification.</p>
+    <button class="btn">Use FastText</button>
+  </div>
+
+  <div class="card">
+    <img src="https://miro.medium.com/v2/resize:fit:1024/1*30NEkAjE2LFhVTaRJ3xg9g.png" alt="Common Crawl Image" style="width:100%; border-radius: 10px;">
+    <h3>Common Crawl Corpus</h3>
+    <p>Massive web scraped dataset used in training models like GPT, BERT, etc.</p>
+    <button class="btn">Browse Dataset</button>
+  </div>
+
+</div>
+
+  <footer>
+    © 2025 Suryakanta Senapati — All Rights Reserved 🔱
+  </footer>
+
+</body>
+</html>
